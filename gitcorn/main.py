@@ -1,5 +1,5 @@
 print("hello world")
-a=1000
-b=2000
+a=11
+b=22
 sum=a+b
 print("The sum of a and b is:", sum)
